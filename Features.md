@@ -14,3 +14,5 @@ AutoCraft also lets you repair durability of items such as tools and armor using
 
 ###Click Delay Adjustment
 You can specify the delay in ticks between crafting click operations using /autocraft delay &lt;number&gt;. It must be 0 or a positive integer. Recommended value is 0 for singleplayer and servers that allow fastclick, in order to have the fastest crafting possible. For multiplayer servers that disallow fastclick (e.g. through NoCheatPlus), a delay of 2 may be good to start from, but you should adjust it accordingly since different servers can have different settings.
+
+See the [commands page](https://github.com/Kyzderp/AutoCraftMod/wiki/Commands) for more information.
