@@ -5,5 +5,5 @@ AutoCraft is a LiteMod for Minecraft that helps with semi-automated crafting in 
 ###Documentation
 * Features and Usage <<< click here!
 * Commands
-* Download and Installation
+* [Download and Installation](https://github.com/Kyzderp/AutoCraftMod/wiki/Download-and-Installation)
 * Changelog
