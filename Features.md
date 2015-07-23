@@ -13,6 +13,7 @@ The recipes for your inventory and crafting table are stored separately, so you 
 AutoCraft also lets you repair durability of items such as tools and armor using Minecraft's default combining of the items in the crafting grid. Currently, only the inventory autocrafting supports durability repairing. Simply put two of the broken items in your inventory crafting grid like you would normally do when combining them, SHIFT + ENTER to store, then hold ENTER and watch as all the other items get combined too.
 
 ###Click Delay Adjustment
-You can specify the delay in ticks between crafting click operations using /autocraft delay &lt;number&gt;. It must be 0 or a positive integer. Recommended value is 0 for singleplayer and servers that allow fastclick, in order to have the fastest crafting possible. For multiplayer servers that disallow fastclick (e.g. through NoCheatPlus), a delay of 2 may be good to start from, but you should adjust it accordingly since different servers can have different settings.
+You can specify the delay in ticks between crafting click operations using /autocraft delay &lt;number&gt;. It must be 0 or a positive integer. Recommended value is 0 for singleplayer and servers that allow fastclick, in order to have the fastest crafting possible. For multiplayer servers that disallow fastclick (e.g. through NoCheatPlus), a delay of 2 may be good to start from, but you should adjust it accordingly since different servers can have different settings. See the [commands page](https://github.com/Kyzderp/AutoCraftMod/wiki/Commands) for more information.
 
-See the [commands page](https://github.com/Kyzderp/AutoCraftMod/wiki/Commands) for more information.
+
+To download and install, click [here](https://github.com/Kyzderp/AutoCraftMod/wiki/Download-and-Installation).
