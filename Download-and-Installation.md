@@ -9,7 +9,7 @@ Here are two easy ways to access the .minecraft folder:
 This mod uses LiteLoader! 
 * If you're using Floxmod or AMD's modpack, good for you, LiteLoader is already included. 
 * If you're using another modpack, you can check the .minecraft folder. If you see a folder called "liteconfig" you also have LiteLoader.
-* If you do NOT have LiteLoader, you can download it from [here](http://www.liteloader.com/). Click on older versions and download a 1.7.2 version.
+* If you do NOT have LiteLoader, you can download it from [here](http://www.liteloader.com/). Click on older versions and download a 1.7.2 version. Then just follow the installation instructions for LiteLoader.
 
 Make sure that your LiteLoader matches the version the AutoCraft you're downloading is for (1.7.2).
 
