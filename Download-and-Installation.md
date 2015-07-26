@@ -17,4 +17,4 @@ Make sure that your LiteLoader matches the version the AutoCraft you're download
 Once you have LiteLoader, the rest is easy. Simply download the AutoCraft mod from the below link and drag it into the "mods" folder under the .minecraft folder.
 
 ####Download Links####
-* [1.7.2] [[v1.2.3]](http://www.mediafire.com/download/vx5ppjzp8vj7am7/mod_autocraft_1.2.3_mc1.7.2.litemod)
+* [1.7.2] [v1.2.3](http://www.mediafire.com/download/vx5ppjzp8vj7am7/mod_autocraft_1.2.3_mc1.7.2.litemod)
